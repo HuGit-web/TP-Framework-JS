@@ -1,0 +1,17 @@
+{
+  "index": {
+    "badge": "PRÉSENTATION",
+    "title": "Bonjour je suis Hugo, Future Web Designer",
+    "subtitle": "J'ai conçu et réalisé ces pages web.",
+    "hireMe": "Engagez-moi",
+    "myWork": "Mes projets",
+    "years": "Année d'expérience",
+    "projects": "Projets terminés",
+    "aboutTitle": "À propos",
+    "aboutText": "Je suis étudiant et j'apprends le développement web avec Nuxt.",
+    "contactTitle": "Contact",
+    "language": "Langue",
+    "english": "Anglais",
+    "french": "Français"
+  }
+}

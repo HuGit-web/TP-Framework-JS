@@ -1,0 +1,17 @@
+{
+  "index": {
+    "badge": "INTRODUCE",
+    "title": "Hi from Hugo, Future Web Designer",
+    "subtitle": "I designed and built these simple web pages.",
+    "hireMe": "Hire Me",
+    "myWork": "My Work",
+    "years": "Years of Experience",
+    "projects": "Projects Completed",
+    "aboutTitle": "About",
+    "aboutText": "I am a student learning web development with Nuxt.",
+    "contactTitle": "Contact",
+    "language": "Language",
+    "english": "English",
+    "french": "Français"
+  }
+}
